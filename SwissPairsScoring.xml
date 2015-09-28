@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE book>
+<!DOCTYPE book [
+<!ENTITY rarr "->">
+<!ENTITY ndash "--">
+] 
+>
 <article>
 <title>Swiss
 	Pairs with Bridgemate(II)s and SwissPairsScorer</title>
@@ -11,409 +15,477 @@ advance</title>
 	up-to-date EBU database and BMPro members database:</i>
 	Player
 	Database &rarr; Player Management &rarr; Download EBU Database
+</listitem>
 	<listitem><i>If
 	possible, create a players database file with expected players and
 	EBU  numbers. <!-- BR -->See: </i>Player Database &rarr; Player Management
 	&rarr; Import PD from CSV file
 	
+</listitem>
+		</orderedlist>
+</section>
 	<section><title>Before
 			the start</title>
+<orderedlist continuation="continue">
 	<listitem>Swiss
 	Pairs Events &rarr; Create New Event
 	Club/Event
-</orderedlist>
-<itemizedlist>
 	<itemizedlist>
 		<listitem>Club
 		Name = Cambridge?
+	</listitem>
 		<listitem>Club
 		Number = ? &ndash; <i>needed for P2P?</i>
 		
+	</listitem>
 		<listitem>Event
 		Name = Two Session Swiss Pairs
+	</listitem>
 		<listitem>Date
 		of Event <i>&ndash; should default to today</i>
+	</listitem>
 		<listitem>Scorer
 		= Colin/Paul
+	</listitem>
 		<listitem>EBU
 		P2P = 10 Normal P2P Session ?  <i>&ndash; check</i>
-	</itemizedlist>
+	</listitem>
 </itemizedlist>
 		
-<orderlist continuation="continues">
+	</listitem>
+<listitem>
 	Movement
-</orderedlist>
 <itemizedlist>
-	<itemizedlist>
-		<listitem>
+	<listitem>
 		Session 1, Rounds 3, Low Board 1;
 		Session 2, Rounds 3, Low Board 1
+	</listitem>
 		<listitem>Section
 		= <i>colour</i>, Tables = ?
 		<itemizedlist>
+			<listitem>
 			<i>Number
 			of tables should be more than the expected number to accommodate
 			diffirent pairs playing in different rounds/sessions</i>
+	</listitem>
 		</itemizedlist>
+	</listitem>
 		<listitem>Boards
 		per round = 8
+	</listitem>
 		<listitem>First
 		Board for Triple Table 3 = 49/50 <i>&ndash; first board number not
 		used in main boards</i> 
 		
+</listitem>
 		<listitem>Results
 		Mode = Board Scoring
+	</listitem>
 		<listitem>Scoring:
 		Method = Swiss Pairs
+	</listitem>
 		<listitem>Bulter
 		Drops = <i>not used</i>
+	</listitem>
 		<listitem>VP
 		Scale = <i>not used &ndash; for IMPs scoring</i>
+	</listitem>
 		<listitem><span STYLE="font-style: normal">No.
 		of Tables Override</span><i> = actual number of tables &ndash; can
 		be set later</i>
+</listitem>
 		<listitem>
 		Convert to VP &ndash; ON
+	</listitem>
 		<listitem>OK
 		<i>&ndash; should give two events. combined to third event </i>
 		
+	</listitem>
 	</itemizedlist>
-</itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem>Select
 	combined event &rarr; Retrieve Event
 	
+</listitem>
+</orderedlist>
+</section>
 	<section><title>When
 	ready to start</title>
+<orderedlist continuation="continue">
 	<listitem>Assignments
 	&rarr; Missing Pairs
-</orderedlist>
+</listitem>
 <itemizedlist>
 	<listitem><i>Click
 	on numbers of missing pairs to leave: 1 &ndash; number of pairs, in
 	the left box</i>
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
 	<listitem>Assignments
 	&rarr; Assignments
-</orderedlist>
 <itemizedlist>
 	<listitem>Do
 	Round 1 Draw
+</listitem>
 	<listitem>Return
 	to Event Menu
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Results &rarr; BCS Options
+	<variablelist><listitem>
 	Bridgemate
+</listitem>	
 	
-	
-</orderedlist>
 <itemizedlist>
 	<listitem>Show
 	scores points from perspective of: North-South 
-	
+</listitem>	
 	<listitem> (Show
 	Pair Numbers at Round Info)
+</listitem>
 	<listitem> Member
 	Numbers
+</listitem>
 	<listitem>Blank
 	entry not allowed &ndash; OFF 
-	
-	
+</listitem>
+</itemizedlist>
+<listitem>
 	Bridgemate II
+</listitem>
+<itemizedlist>
 	<listitem>
 	Player Names: Names Source: Player
 	&amp; EBU Names Table
+</listitem>
 	<listitem>
 	Ranking and game summary: Ranking:
 	Don't show ranking
+</listitem>
 	<listitem>
 	Display Additional Information:
 	Remaining number of boards to be played &ndash; OFF
+</listitem>
 	<listitem>Next
 	seating at end of round &ndash; ON 
 	
+</listitem>
 	<listitem>Score
 	recap &ndash; ON
+</listitem>
 	<listitem>
 	Automatic Entry of Board Number &ndash;
 	OFF 
 	
+</listitem>
 	<listitem>
 	Enable RESET Function Key &ndash;
 	OFF 
 	
+</listitem>
 	<listitem>OK
+	</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</variablelist>
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Results &rarr; Create Database
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr;  Player Numbers
-</orderedlist>
 <itemizedlist>
 	<listitem>Add
 	Visitors to Player Database &ndash; ON
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Results &rarr; Launch BCS
-</orderedlist>
 <itemizedlist>
-	<itemizedlist>
 		<listitem><i>BCS
 		should launch and show tables added</i>
+</listitem>
 		<listitem><i>Check
 		Bridgemates are active</i>
+</listitem>
 		<listitem><i>Announce
 		Bridgemates are active and to enter EBU numbers (of players at
 		table)</i>
-	</itemizedlist>
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem><i>In
-	BCS, use Round <span STYLE="text-decoration: none">m</span>onitor
+	BCS, use</i> Round monitor<i>
 	tab to monitor number of results entered at tables</i>
 	
 	When
 	all tables have entered one result, the names will be ready to read
+</listitem>
 	<listitem>Player
 	Names 
-	
-</orderedlist>
 <itemizedlist>
 	<listitem><i>Names
 	should be read in automatically, if not try:</i>
 	<itemizedlist>
+		<listitem>
 		Bridgemate
 		Scoring &rarr; Player Numbers &rarr; Read Numbers from BCS
+	</listitem>
 	</itemizedlist>
+</listitem>
 	<listitem><i>Add/correct
 	missing/wrong names from names slips/entry list</i>
+</listitem>
 	<listitem>OK
+	</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Names
-</orderedlist>
 <itemizedlist>
 	<listitem>Write
 	Names to BCS
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Reports <i>&ndash;
 	optional </i>
 	
-</orderedlist>
 <itemizedlist>
 	<listitem>Display:
 	Scrolling
+</listitem>
 	<listitem>Cycle
 	Ranks
+</listitem>
 	<listitem>Ranks
 	+ Latest Match Scores &ndash; ON
+</listitem>
 	<listitem>Ranks
 	+ Next Round Assigns &ndash; ON
+</listitem>
 	<listitem>Ranks
+	</listitem>
 	<listitem><i>Move
 	scrolling results to monitor on extended desktop</i>
+</listitem>
 </itemizedlist>
-
+</listitem>
+</orderedlist>
+</section>
 <section><title>Towards
 the end of the round</title>
-<orderlist continuation="continues">
+<orderedlist continuation="continues">
 	<listitem><i>Use</i>
 	BCS Round monitor tab <i>or</i>
 	Bridgemate Scoring &rarr; Reports &rarr; Missing scores 
-	
-</orderedlist>
 <itemizedlist>
 	<listitem><i>Identify
 	slow tables and chase up!</i>
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem><i>When
 	all results in:</i>
-</orderedlist>
 <itemizedlist>
 	<listitem>Bridgemate
 	Scoring &rarr; Results &rarr; Return 
-	
-</itemizedlist>
-<itemizedlist>
+</listitem>
 	<listitem>Assignments
 	&rarr; Assignments &rarr; Do Round 2 Draw
+</listitem>
 	<listitem>Return
 	to Event Menu
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Results &rarr; Update Movement: Update From: Round 2
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Reports &rarr; Ranks<i> (to refresh display to show
 	assignments)</i>
+</listitem>
 	<listitem><i>Wait
 	for report from BCS &ndash; announce: assignments in Bridgemates</i>
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Results &rarr; Return
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem>
 	Reports &ndash; <i>as
 	needed</i>
-</orderedlist>
 <itemizedlist>
 	<listitem>
 	Ranking &rarr; Round 1 &rarr; Send
 	to Printer
+</listitem>
 	<listitem>CheckSlips
 	&rarr; Checkslips collated (for Guillotine) &rarr; Round 2 &rarr;
 	Send to Printer
 	
+</listitem>
 </itemizedlist>
-<orderedlist>
+</listitem>
+</orderedlist>
+<para>
 	<i>Repeat
 	15, 16, 17 for subsequent rounds</i>
-</orderedlist>
-
+</para>
+</section>
 <section><title>End
 of session</title>
-<orderlist continuation="continues">
+<orderedlist continuation="continues">
 	<listitem><i>Print
 	ranking list, put results of first session on website, etc.</i>
+</listitem>
 	<listitem>Exit
 	BMPro and SwissPairsScorer
+</listitem>
 	<listitem><i>Take
 	a backup of </i><span STYLE="font-style: normal">SwissPairsScorer
 	.dat</span><i> files (e.g. to memory stick or internet cloud):</i>
 	<itemizedlist>
+		<listitem>
 		SPBoards.dat,
 		SPContracts.dat, SPEvents.dat, SPNames and Members.dat
+	</listitem>
 	</itemizedlist>
+</listitem>
 	<listitem><i>Turn
 	off computer and go home</i>
+</listitem>
 </orderedlist>
+</section>
 
-<orderlist continuation="continues">
 	<section><title>Before
 	next session</title>
+<orderedlist continuation="continues">
 	<listitem><i>If
 	this is a new computer:</i>
-</orderedlist>
 <itemizedlist>
-	<itemizedlist>
 		<listitem><i>Restore</i>
 		.dat <i>files to a new folder</i>
+	</listitem>
 		<listitem>
 		SwissPairsScorer &rarr;
 		Administration
 		<itemizedlist>
-			<itemizedlist>
 				<listitem><span STYLE="font-style: normal">Set
 				Folder with Files &ndash;</span><i> select new folder with</i><span STYLE="font-style: normal">
 				.dat </span><i>files</i>
+		</listitem>
 				<listitem>
 				OK
-			</itemizedlist>
+			</listitem>
 		</itemizedlist>
+	</listitem>
 		<listitem>
 		SwissPairsScorer &rarr; Player
 		Database 
 		
 		<itemizedlist>
-			<itemizedlist>
 				<listitem><span STYLE="font-style: normal">Change
 				Database &ndash;</span><i> select </i><span STYLE="font-style: normal">Members.dat
 				</span><i>in new folder</i>
+			</listitem>
 				<listitem>
 				Return
-			</itemizedlist>
+			</listitem>
 		</itemizedlist>
+	</listitem>
 	</itemizedlist>
-</itemizedlist>
-		
-<orderlist continuation="continues">
+</listitem>
 	<listitem>SwissPairsScorer
 	&rarr; Swiss Pairs Events &rarr; select combined event &rarr;
 	Retrieve Event
+</listitem>
 	<listitem><i>If
 	there are new pairs:</i>
-</orderedlist>
 <itemizedlist>
 	<listitem>Player
 	Names &ndash; <i>add their names</i>
+</listitem>
 	<listitem>Properties
 	&rarr; Adj (<i>or</i> C/F?) &ndash; <i>give them an artificial score
 	for session 1</i> 
-	
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem>Assignment
 	&rarr; Missing
-</orderedlist>
-<itemizedlist>
 	<itemizedlist>
 		<listitem><i>Mark
 		any departed pairs as missing</i>
+</listitem>
 		<listitem><i>Mark
 		any new pairs as not missing</i>
-	</itemizedlist>
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem>Assignments
 	&rarr; Assignments
-</orderedlist>
 <itemizedlist>
 	<listitem>Do
 	Round 4 Draw
+</listitem>
 	<listitem>Return
 	to Event Menu
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem>Reports
 	&rarr; Assigments &rarr; Round 4 &rarr; Send to Printer <i>or</i>
 	Scroll Report
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Results &rarr; BCS Options 
 	
 	<i>As
 	above, except: </i>Bridgemate &rarr; Member Numbers &ndash; OFF 
-	
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Results &rarr; Restart, Session=2, Create Database
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr;  Player Numbers &rarr; Write Names to BCS
+</listitem>
 </orderedlist>
 
+</section>
 <section><title>	Next
 session</title>
-<orderlist continuation="continues">
+<orderedlist continuation="continues">
 	<listitem>Bridgemate
 	Scoring &rarr; Results &rarr; Launch BCS
-</orderedlist>
 <itemizedlist>
-	<itemizedlist>
 		<listitem><i>BCS
 		should launch and show tables added</i>
+</listitem>
 		<listitem><i>Check
 		Bridgemates are active</i>
-	</itemizedlist>
+</listitem>
 </itemizedlist>
-<orderlist continuation="continues">
+</listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Reports <i>&ndash;
 	as above</i>
+</listitem>
 </orderedlist>
 <i>	Continue
 as above: repeat 15, 16, 17.</i>
 	
+</section>
 <section><title>	End
 of event</title>
-<orderlist continuation="continues">
+<orderedlist continuation="continues">
 	<listitem><span STYLE="font-style: normal">Reports
 	&rarr; Internet Functions &rarr; EBU P2P File Results </span><i>&ndash;
 	submit to EBU</i>
+</listitem>
 </orderedlist>
-</BODY>
-</HTML>
+</section>
+</article>
