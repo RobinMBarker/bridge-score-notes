@@ -5,14 +5,11 @@
 ] 
 >
 <article xmlns="http://docbook.org/ns/docbook" version="5.0" xml:lang="en">
-	<info>	
 <title>Swiss
 	Pairs with Bridgemate(II)s and SwissPairsScorer</title>
-</info>
-<section>
+<orderedlist continuation="restarts">
 	<title>In
 advance</title>
-<orderedlist continuation="restarts">
 	<listitem><para>Get
 	up-to-date EBU database and BMPro members database:</para>
       <para>
@@ -31,10 +28,9 @@ advance</title>
       </prompt>
 </para></listitem>
 		</orderedlist>
-</section>
-	<section><title>Before
-			the start</title>
 <orderedlist continuation="continues">
+	<title>Before
+			the start</title>
 	<listitem><para>Swiss
 	Pairs Events &rarr; Create New Event
 	<variablelist>
@@ -126,10 +122,9 @@ advance</title>
 	
 </para></listitem>
 </orderedlist>
-</section>
-	<section><title>When
-	ready to start</title>
 <orderedlist continuation="continues">
+	<title>When
+	ready to start</title>
 	<listitem><para>Assignments
 	&rarr; Missing Pairs
 </para>
@@ -300,10 +295,8 @@ advance</title>
 </itemizedlist>
 </para></listitem>
 </orderedlist>
-</section>
-<section><title>Towards
-the end of the round</title>
 <orderedlist continuation="continues">
+<title>Towards the end of the round</title>
 	<listitem><para><emphasis>Use</emphasis>
 	BCS Round monitor tab <emphasis>or</emphasis>
 	Bridgemate Scoring &rarr; Reports &rarr; Missing scores 
@@ -360,10 +353,8 @@ the end of the round</title>
 	<emphasis>Repeat
 	15, 16, 17 for subsequent rounds</emphasis>
 </para>
-</section>
-<section><title>End
-of session</title>
 <orderedlist continuation="continues">
+<title>End of session</title>
 	<listitem><para><emphasis>Print
 	ranking list, put results of first session on website, etc.</emphasis>
 </para></listitem>
@@ -384,11 +375,8 @@ of session</title>
 	off computer and go home</emphasis>
 </para></listitem>
 </orderedlist>
-</section>
-
-	<section><title>Before
-	next session</title>
 <orderedlist continuation="continues">
+<title>Before next session</title>
 	<listitem><para><emphasis>If
 	this is a new computer:</emphasis>
 <itemizedlist>
@@ -479,11 +467,8 @@ of session</title>
 	Scoring &rarr;  Player Numbers &rarr; Write Names to BCS
 </para></listitem>
 </orderedlist>
-
-</section>
-<section><title>	Next
-session</title>
 <orderedlist continuation="continues">
+<title>	Next session</title>
 	<listitem><para>Bridgemate
 	Scoring &rarr; Results &rarr; Launch BCS
 <itemizedlist>
@@ -500,17 +485,12 @@ session</title>
 	as above</emphasis>
 </para></listitem>
 </orderedlist>
-<para>	Continue
-as above: repeat 15, 16, 17.</para>
-	
-</section>
-<section><title>	End
-of event</title>
+<para>Continue as above: repeat 15, 16, 17.</para>
 <orderedlist continuation="continues">
+<title>	End of event</title>
 	<listitem><para><prompt>Reports
 	&rarr; Internet Functions &rarr; EBU P2P File Results </prompt><emphasis>&ndash;
 	submit to EBU</emphasis>
 </para></listitem>
 </orderedlist>
-</section>
 </article>
