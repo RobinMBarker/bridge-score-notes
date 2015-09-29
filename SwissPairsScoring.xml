@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE book [
+<!DOCTYPE article [
 <!ENTITY rarr "->">
 <!ENTITY ndash "--">
 ] 
 >
-<article>
+<article xmlns="http://docbook.org/ns/docbook" version="5.0" xml:lang="en">
+	<info>	
 <title>Swiss
 	Pairs with Bridgemate(II)s and SwissPairsScorer</title>
+</info>
 <section>
 	<title>In
 advance</title>
@@ -29,7 +31,11 @@ advance</title>
 <orderedlist continuation="continue">
 	<listitem>Swiss
 	Pairs Events &rarr; Create New Event
-	Club/Event
+	<variablelist>
+		<term>
+			Club/Event
+		</term>
+		<listitem>
 	<itemizedlist>
 		<listitem>Club
 		Name = Cambridge?
@@ -53,8 +59,10 @@ advance</title>
 </itemizedlist>
 		
 	</listitem>
-<listitem>
+<term>
 	Movement
+</term>
+<listitem>
 <itemizedlist>
 	<listitem>
 		Session 1, Rounds 3, Low Board 1;
@@ -101,7 +109,9 @@ advance</title>
 		<i>&ndash; should give two events. combined to third event </i>
 		
 	</listitem>
-	</itemizedlist>
+</itemizedlist>
+</listitem>
+</variablelist>
 </listitem>
 	<listitem>Select
 	combined event &rarr; Retrieve Event
@@ -134,10 +144,11 @@ advance</title>
 </listitem>
 	<listitem>Bridgemate
 	Scoring &rarr; Results &rarr; BCS Options
-	<variablelist><listitem>
-	Bridgemate
-</listitem>	
-	
+	<variablelist>
+		<term>
+			Bridgemate
+		</term>
+	<listitem>
 <itemizedlist>
 	<listitem>Show
 	scores points from perspective of: North-South 
@@ -188,6 +199,7 @@ advance</title>
 	<listitem>OK
 	</listitem>
 </itemizedlist>
+</listitem>
 </variablelist>
 </listitem>
 	<listitem>Bridgemate
