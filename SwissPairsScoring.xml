@@ -415,23 +415,32 @@
     <guimenu>Swiss Pairs Events</guimenu> &rarr; 
 	select combined event &rarr;
 	<guimenuitem>Retrieve Event</guimenuitem>
-</para></listitem>
-<listitem><para>
-    If there are new pairs:
-<itemizedlist>
-  <listitem><para>
-      <guimenu>Player Names</guimenu> &ndash; add their names
-</para></listitem>
-<listitem><para>
-    <guimenu>Properties</guimenu> &rarr; 
-    Adj (<emphasis>or</emphasis> C/F?) &ndash; 
-    give them an artificial score for session 1 
-</para></listitem>
-</itemizedlist>
-</para></listitem>
-<listitem><para>
-    <guimenu>Assignment</guimenu> &rarr; 
-    <guisubmenu>Missing Pairs</guisubmenu>
+    </para></listitem>
+    <listitem><para>
+	<guimenu>Event Details</guimenu> &rarr;
+	<guisubmenu>Club/Event Details</guisubmenu> &rarr;
+	<guilabel>Date of Event</guilabel> &ndash; today's date</para>
+      <para><emphasis>If you don't change the date now, you should wait
+	  until all the results are in.  It is unsafe to change the date
+	  while using the <application>BMPro</application> results database.
+    </emphasis></para></listitem>
+    <listitem><para>
+	If there are new pairs:
+	<itemizedlist>
+	  <listitem><para>
+	      <guimenu>Player Names</guimenu> &ndash; add their names
+	  </para></listitem>
+	  <listitem><para>
+	      <guimenu>Properties</guimenu> &rarr; 
+	      <guisubmenu>Adj</guisubmenu> 
+	      (<emphasis>or</emphasis> <guisubmenu>C/F</guisubmenu>?) 
+	      &ndash; give them an artificial score for session 1 
+	  </para></listitem>
+	</itemizedlist>
+    </para></listitem>
+    <listitem><para>
+	<guimenu>Assignment</guimenu> &rarr; 
+	<guisubmenu>Missing Pairs</guisubmenu>
 	<itemizedlist>
 	  <listitem><para>
 	      Mark any departed pairs as missing
