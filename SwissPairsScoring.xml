@@ -12,30 +12,36 @@
 	Get up-to-date EBU database and 
 	<application>BMPro</application> members database:
 	</para><para>
+	<application>SwissPairsScorer</application> &rarr;
 	<guimenu>Player	Database</guimenu> &rarr; 
-	<guisubmenu>Player Management</guisubmenu> &rarr; 
+	<guisubmenu>Player Datahase</guisubmenu> &rarr; 
 	<guimenuitem>Download EBU Database</guimenuitem>
     </para></listitem>
     <listitem>
-      <para>If possible,
+      <para>
+	If possible,
 	create a players database file with expected players and
 	EBU  numbers.
-	</para>
-	<para>
-	See: <guimenu>Player Database</guimenu> &rarr; 
-	      <guisubmenu>Player Management</guisubmenu>	&rarr; 
-	      <guimenuitem>Import PD from CSV file</guimenuitem>
+      </para>
+      <para>
+	See: 
+	<application>SwissPairsScorer</application> &rarr;
+	<guimenu>Player Database</guimenu> &rarr; 
+	<guisubmenu>Player Management</guisubmenu>	&rarr; 
+	<guimenuitem>Import PD from CSV file</guimenuitem>
       </para>
     </listitem>
   </orderedlist>		
   <orderedlist continuation="continues">
     <title>Before the start</title>
-    <listitem><para><guimenu>Swiss
-	      Pairs Events</guimenu> &rarr; 
-	    <guimenuitem>Create New Event</guimenuitem>
+    <listitem><para>
+	<application>SwissPairsScorer</application> &rarr;
+	<guimenu>Swiss Pairs Events</guimenu> &rarr; 
+	<guimenuitem>Create New Event</guimenuitem>
 	<variablelist>
 	  <varlistentry><term><guisubmenu>
 			Club/Event
+			Details
 		  </guisubmenu></term>
 		<listitem><para>
 	<itemizedlist>
@@ -62,15 +68,15 @@
       </itemizedlist>
 	</para></listitem>
       </varlistentry>
-      <varlistentry><term><guisubmenu>Movement</guisubmenu>
+      <varlistentry><term><guisubmenu>Movement Details</guisubmenu>
 	</term>
 	<listitem><para>
 	    <itemizedlist>
 	      <listitem><para>
-		  <guilabel>Session</guilabel> <userinput>1</userinput>, 
+		  <guilabel>Session</guilabel> <guilabel>1</guilabel>, 
 		  <guilabel>Rounds</guilabel> <userinput>3</userinput>, 
 		  <guilabel>Low Board</guilabel> <userinput>1</userinput>;
-		  <guilabel>Session</guilabel> <userinput>2</userinput>, 
+		  <guilabel>Session</guilabel> <guilabel>2</guilabel>, 
 		  <guilabel>Rounds</guilabel> <userinput>3</userinput>, 
 		  <guilabel>Low Board</guilabel> <userinput>1</userinput>
 	    </para></listitem>
@@ -103,7 +109,7 @@
 	    <guilabel>Convert to VP</guilabel> &ndash; ON
 	</para></listitem>
 	<listitem><para><guimenuitem>OK</guimenuitem> &ndash; 
-	    <emphasis>should give two events. combined to third event
+	    <emphasis>should give two events: combined to third event
 	    </emphasis>
 	</para></listitem>
       </itemizedlist>
@@ -135,7 +141,7 @@
 </para></listitem>
 <listitem><para><guimenu>Bridgemate Scoring</guimenu> &rarr; 
 		<guisubmenu>Results</guisubmenu> &rarr; 
-		<guimenuitem>BCS Options</guimenuitem>
+		<guimenuitem>Set BCS Options</guimenuitem>
       </para>
 	<variablelist>
 	  <varlistentry><term><guisubmenu>
@@ -228,10 +234,16 @@
     </para><para>
     When all tables have entered one result, the names will be ready to read
 </para></listitem>
-<listitem><para><guimenu>Player Names</guimenu> 
-<itemizedlist>
-	<listitem><para>Names
-	should be read in automatically, if not try:
+<listitem><para> 
+    <guimenu>Bridgemate Scoring</guimenu> &rarr; 
+    <guisubmenu>Results</guisubmenu> &rarr; 
+    <guimenuitem>Return</guimenuitem>
+    <itemizedlist>
+      <listitem><para>
+          <guimenu>Player Names</guimenu> &rarr; 
+      </para></listitem>
+      <listitem><para>
+	  Names should be read in automatically, if not try:
       </para><para>
       <guimenu>Bridgemate Scoring</guimenu> &rarr;
       <guisubmenu>Player Numbers</guisubmenu> &rarr; 
@@ -314,7 +326,8 @@
     <emphasis> (to refresh display to show assignments)</emphasis>
 </para></listitem>
 <listitem><para>
-    Wait for report from BCS &ndash; announce: assignments in Bridgemates
+    Wait for report from <application>BMPro</application> 
+    &ndash; announce: assignments in Bridgemates
 </para></listitem>
 <listitem><para>
     <guimenu>Bridgemate Scoring</guimenu> &rarr; 
@@ -327,7 +340,7 @@
 	    <guimenu>Reports</guimenu> &ndash; <emphasis>as needed</emphasis>
 <itemizedlist>
       <listitem><para>
-	  <guilabel>Ranking</guilabel> &rarr; 
+	  <guilabel>Ranks</guilabel> &rarr; 
 	  <guilabel>Round 1</guilabel> &rarr; 
 	  <guimenuitem>Send to Printer</guimenuitem>
 </para></listitem>
@@ -372,14 +385,15 @@
 	<listitem><para>Turn off computer and go home
 </para></listitem>
 </orderedlist>
-<orderedlist continuation="continues">
-<title>Before next session</title>
-	<listitem><para><emphasis>If
+  <orderedlist continuation="continues">
+    <title>Before next session</title>
+    <listitem><para><emphasis>If
 	this is a new computer:</emphasis>
-<itemizedlist>
-		<listitem><para>Restore
-		    <filename class="extension">.dat</filename> 
-		  	</para></listitem>
+	<itemizedlist>
+	  <listitem><para>Restore
+	      <filename class="extension">.dat</filename> 
+	      files to a new folder
+	  </para></listitem>
 		<listitem><para>
 		    <application>SwissPairsScorer</application> &rarr;
 		    <guimenu>Administration</guimenu>
@@ -428,13 +442,19 @@
 	If there are new pairs:
 	<itemizedlist>
 	  <listitem><para>
-	      <guimenu>Player Names</guimenu> &ndash; add their names
+	      <guimenu>Player Names</guimenu> &rarr; add their names,
+	      using an unused pair number;
+	      <guimenuitem>OK</guimenuitem>
 	  </para></listitem>
 	  <listitem><para>
 	      <guimenu>Properties</guimenu> &rarr; 
 	      <guisubmenu>Adj</guisubmenu> 
-	      (<emphasis>or</emphasis> <guisubmenu>C/F</guisubmenu>?) 
-	      &ndash; give them an artificial score for session 1 
+	<!--
+	      (<emphasis>or</emphasis> <guisubmenu>C/F</guisubmenu>?)
+	--> 
+	      &ndash; give them an artificial score for session 1
+	      (hit return key to enter number);
+	      <guimenuitem>OK</guimenuitem>
 	  </para></listitem>
 	</itemizedlist>
     </para></listitem>
@@ -472,9 +492,9 @@
 <listitem><para>
       <guimenu>Bridgemate Scoring</guimenu> &rarr; 
       <guisubmenu>Results</guisubmenu> &rarr; 
-      <guimenuitem>BCS Options</guimenuitem> 
+      <guimenuitem>Set BCS Options</guimenuitem> 
       </para><para>
-      <emphasis>As above, except: </emphasis>
+      <emphasis>As above, at 7, except: </emphasis>
       <guisubmenu>Bridgemate</guisubmenu> &rarr; 
       <guilabel>Member Numbers</guilabel> &ndash; OFF 
 </para></listitem>
@@ -513,7 +533,7 @@
     <emphasis>&ndash; as above</emphasis>
 </para></listitem>
 </orderedlist>
-<para>Continue as above: repeat 15, 16, 17.</para>
+<para>Continue as above: repeat 14 &ndash; 17.</para>
   <orderedlist continuation="continues">
     <title>	End of event</title>
     <listitem><para>Check there are no missing scores: 
@@ -532,6 +552,10 @@
 	<guimenuitem>Internet Functions</guimenuitem> &rarr; 
 	<guilabel>EBU P2P File Results </guilabel>
 	<emphasis>&ndash; submit to EBU</emphasis>
+    </para></listitem>
+    <listitem><para>
+      Exit <application>SwissPairsScorer</application>;
+      backup files; turn off computer and go home.
     </para></listitem>
   </orderedlist>
 </article>
