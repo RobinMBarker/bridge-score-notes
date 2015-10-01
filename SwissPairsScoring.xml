@@ -387,7 +387,7 @@
 		  <listitem><para>
 		      <guimenuitem>Set Folder with Files</guimenuitem>
 		      &ndash; select new folder with
-		      <filename class="extension">.dat</filename>files
+		      <filename class="extension">.dat</filename> files
 	</para></listitem>
 				<listitem><para>
 				    <guimenuitem>OK</guimenuitem>
@@ -451,7 +451,7 @@
 </itemizedlist>
 </para></listitem>
 <listitem><para>
-    <guimenu>Assignments</guimenu>&rarr;
+    <guimenu>Assignments</guimenu> &rarr;
     <guisubmenu>Assignments</guisubmenu>
 <itemizedlist>
   <listitem><para>
@@ -470,13 +470,13 @@
   <guimenuitem>Scroll Report</guimenuitem>
 </para></listitem>
 <listitem><para>
-      <guimenu>Bridgemate
-	Scoring</guimenu> &rarr; 
+      <guimenu>Bridgemate Scoring</guimenu> &rarr; 
       <guisubmenu>Results</guisubmenu> &rarr; 
       <guimenuitem>BCS Options</guimenuitem> 
-	<emphasis>As above, except: </emphasis>
-	<guisubmenu>Bridgemate</guisubmenu> &rarr; 
-	    <guilabel>Member Numbers</guilabel> &ndash; OFF 
+      </para><para>
+      <emphasis>As above, except: </emphasis>
+      <guisubmenu>Bridgemate</guisubmenu> &rarr; 
+      <guilabel>Member Numbers</guilabel> &ndash; OFF 
 </para></listitem>
 <listitem><para>
     <guimenu>Bridgemate	Scoring</guimenu> &rarr; 
@@ -514,23 +514,24 @@
 </para></listitem>
 </orderedlist>
 <para>Continue as above: repeat 15, 16, 17.</para>
-<orderedlist continuation="continues">
-<title>	End of event</title>
-<listitem><para>Check there are no missing scores: 
-    <guimenu>Enter Scores</guimenu> &rarr; 
-    <guimenuitem>Missing Scores</guimenuitem>
-</para></listitem>
-<listitem><para>
-    Exit <application>BMPro</application>
-</para></listitem>
-<listitem><para>
-    Print ranking list, put results of first session on website, etc.
-</para></listitem>
-<listitem><para>
-    <guimenu>Reports</guimenu> &rarr; 
-    <guimenuitem>Internet Functions</guimenuitem> &rarr; 
-    <guilabel>EBU P2P File Results </guilabel>
-    <emphasis>&ndash; submit to EBU</emphasis>
-</para></listitem>
-</orderedlist>
+  <orderedlist continuation="continues">
+    <title>	End of event</title>
+    <listitem><para>Check there are no missing scores: 
+    	<guimenu>Enter Scores</guimenu> &rarr; 
+    	<guimenuitem>Missing Scores</guimenuitem>
+    </para></listitem>
+    <listitem><para>
+	Exit <application>BMPro</application>
+    </para></listitem>
+    <listitem><para>
+    	Print ranking list, 
+    	put results of second session and overall result on website, etc.
+    </para></listitem> 
+    <listitem><para>
+        <guimenu>Reports</guimenu> &rarr; 
+	<guimenuitem>Internet Functions</guimenuitem> &rarr; 
+	<guilabel>EBU P2P File Results </guilabel>
+	<emphasis>&ndash; submit to EBU</emphasis>
+    </para></listitem>
+  </orderedlist>
 </article>
