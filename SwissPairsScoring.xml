@@ -5,14 +5,17 @@
 ] 
 >
 <article xmlns="http://docbook.org/ns/docbook" version="5.0" xml:lang="en">
-  <title>Swiss Pairs with Bridgemate(II)s and SwissPairsScorer</title>
+  <title>Swiss Pairs with Bridgemates and EBUScoreSwissPairs</title>
+  <subtitle>Robin Barker</subtitle>
+  <subtitle>2015-10-01, for SwissPairsScorer</subtitle>
+  <subtitle>Revised: 2015-07-11, for EBUScoreSwissPairs 1.1.8</subtitle>
   <orderedlist continuation="restarts">
     <title>In advance</title>
     <listitem><para>
 	Get up-to-date EBU database and 
 	<application>BMPro</application> members database:
 	</para><para>
-	<application>SwissPairsScorer</application> &rarr;
+	<application>EBUScoreSwissPairs</application> &rarr;
 	<guimenu>Player	Database</guimenu> &rarr; 
 	<guisubmenu>Player Datahase</guisubmenu> &rarr; 
 	<guimenuitem>Download EBU Database</guimenuitem>
@@ -25,7 +28,7 @@
       </para>
       <para>
 	See: 
-	<application>SwissPairsScorer</application> &rarr;
+	<application>EBUScoreSwissPairs</application> &rarr;
 	<guimenu>Player Database</guimenu> &rarr; 
 	<guisubmenu>Player Management</guisubmenu>	&rarr; 
 	<guimenuitem>Import PD from CSV file</guimenuitem>
@@ -35,7 +38,7 @@
   <orderedlist continuation="continues">
     <title>Before the start</title>
     <listitem><para>
-	<application>SwissPairsScorer</application> &rarr;
+	<application>EBUScoreSwissPairs</application> &rarr;
 	<guimenu>Swiss Pairs Events</guimenu> &rarr; 
 	<guimenuitem>Create New Event</guimenuitem>
 	<variablelist>
@@ -189,7 +192,7 @@
     &ndash; OFF 
 </para></listitem>
 	<listitem><para>
-	    <guilabel>Enable RESET Function Key</guilabel> &ndash; OFF
+	    <guilabel>Enable RESET Function Key</guilabel> &ndash; ON
 </para></listitem>
 <listitem><para><guimenuitem>OK</guimenuitem>
 </para></listitem>
@@ -208,7 +211,8 @@
     <guisubmenu>Player Numbers</guisubmenu>
 <itemizedlist>
   <listitem><para><guilabel>Add
-	Visitors to Player Database</guilabel> &ndash; ON
+		Visitors to Player Database</guilabel> &ndash; ON
+	&ndash; <emphasis>default</emphasis>
 </para></listitem>
 </itemizedlist>
 </para></listitem>
@@ -232,7 +236,7 @@
     use <guisubmenu>Round monitor</guisubmenu>
     tab to monitor number of results entered at tables
     </para><para>
-    When all tables have entered one result, the names will be ready to read
+    When all tables have entered one result, the names will be ready
 </para></listitem>
 <listitem><para> 
     <guimenu>Bridgemate Scoring</guimenu> &rarr; 
@@ -243,7 +247,7 @@
           <guimenu>Player Names</guimenu> &rarr; 
       </para></listitem>
       <listitem><para>
-	  Names should be read in automatically, if not try:
+	  Names should have been read in automatically, if not try:
       </para><para>
       <guimenu>Bridgemate Scoring</guimenu> &rarr;
       <guisubmenu>Player Numbers</guisubmenu> &rarr; 
@@ -369,10 +373,10 @@
     Print ranking list, put results of first session on website, etc.
 </para></listitem>
 <listitem><para>
-    Exit <application>SwissPairsScorer</application>
+    Exit <application>EBUScoreSwissPairs</application>
 </para></listitem>
 <listitem><para>
-    Take a backup of <application>SwissPairsScorer</application>
+    Take a backup of <application>EBUScoreSwissPairs</application>
     <filename class="extension">.dat</filename> files 
     (e.g. to memory stick or internet cloud):
 	</para><para>
@@ -395,7 +399,7 @@
 	      files to a new folder
 	  </para></listitem>
 		<listitem><para>
-		    <application>SwissPairsScorer</application> &rarr;
+		    <application>EBUScoreSwissPairs</application> &rarr;
 		    <guimenu>Administration</guimenu>
 		<itemizedlist>
 		  <listitem><para>
@@ -409,7 +413,7 @@
 		</itemizedlist>
 	</para></listitem>
 		<listitem><para>
-		    <application>SwissPairsScorer</application> &rarr; 
+		    <application>EBUScoreSwissPairs</application> &rarr; 
 		    <guimenu>Player Database</guimenu>
 		    <itemizedlist>
 		      <listitem><para>
@@ -425,7 +429,7 @@
 	</itemizedlist>
 </para></listitem>
 <listitem><para>
-    <application>SwissPairsScorer</application> &rarr;
+    <application>EBUScoreSwissPairs</application> &rarr;
     <guimenu>Swiss Pairs Events</guimenu> &rarr; 
 	select combined event &rarr;
 	<guimenuitem>Retrieve Event</guimenuitem>
@@ -550,11 +554,11 @@
     <listitem><para>
         <guimenu>Reports</guimenu> &rarr; 
 	<guimenuitem>Internet Functions</guimenuitem> &rarr; 
-	<guilabel>EBU P2P File Results </guilabel>
+	<guilabel>EBU UMS File Results </guilabel>
 	<emphasis>&ndash; submit to EBU</emphasis>
     </para></listitem>
     <listitem><para>
-      Exit <application>SwissPairsScorer</application>;
+      Exit <application>EBUScoreSwissPairs</application>;
       backup files; turn off computer and go home.
     </para></listitem>
   </orderedlist>
