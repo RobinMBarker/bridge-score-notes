@@ -1,0 +1,16 @@
+Notes on running Swiss Pairs with SwissPairsScorer (EBUscore SwissPairs) and Bridgemates
+
+Souce is docbook XML.  Convert to FO with:
+
+xsltproc --stringparam body.font.family Helvetica \
+	--stringparam body.font.master 9 \
+	--stringparam orderedlist.label.width 2em \
+	fo/docbook.xsl SwissPairsScoring.xml
+
+Git repository
+
+190 git svn clone  file:///c/svn/bridge/score -A ../authors.txt -T notes
+193 cd Score
+195 git branch -a
+196 git log
+201 git push  --set-upstream https://bitbucket.org/rmb1/Bridge-Score-Notes.git master
