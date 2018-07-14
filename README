@@ -2,14 +2,18 @@ Notes on running Swiss Pairs with SwissPairsScorer (EBUscore SwissPairs) and Bri
 
 Souce is docbook XML.  Convert to FO with:
 
->xsltproc --stringparam body.font.family Helvetica \
-	--stringparam body.font.master 9 \
-	--stringparam paper.type A4 \
+> xsltproc -o SwissPairsScoring.fo		\ 
+	--stringparam body.font.family Helvetica \
+	--stringparam body.font.master 9	\
+	--stringparam paper.type A4 		\
 	--stringparam orderedlist.label.width 2em \
 	docbook-x.xx/fo/docbook.xsl SwissPairsScoring.xml
 
 > fop SwissPairsScoring.fo SwissPairsScoring.pdf
 
+Convert to HTML:
+
+> xsltproc -o SwissPairsScoring.html docbook-x.xx/html/docbook.xsl SwissPairsScoring.xml
 
 Git repository
 
