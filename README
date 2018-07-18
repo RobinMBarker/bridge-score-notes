@@ -7,13 +7,13 @@ Souce is docbook XML.  Convert to FO with:
 	--stringparam body.font.master 9	\
 	--stringparam paper.type A4 		\
 	--stringparam orderedlist.label.width 2em \
-	docbook-x.xx/fo/docbook.xsl SwissPairsScoring.xml
+	docbook-x.xx-xsl/fo/docbook.xsl SwissPairsScoring.xml
 
 > fop SwissPairsScoring.fo SwissPairsScoring.pdf
 
 Convert to HTML:
 
-> xsltproc -o SwissPairsScoring.html docbook-x.xx/html/docbook.xsl SwissPairsScoring.xml
+> xsltproc -o SwissPairsScoring.html docbook-x.xx-xsl/html/docbook.xsl SwissPairsScoring.xml
 
 Git repository
 
